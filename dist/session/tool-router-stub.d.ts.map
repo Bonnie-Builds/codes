@@ -1,0 +1,1 @@
+{"version":3,"file":"tool-router-stub.d.ts","sourceRoot":"","sources":["../../src/session/tool-router-stub.ts"],"names":[],"mappings":"AAOA,OAAO,KAAK,EAAE,eAAe,EAAE,cAAc,EAAE,MAAM,iBAAiB,CAAC;AAWvE,MAAM,WAAW,UAAU;IAQzB,WAAW,CACT,OAAO,EAAE,eAAe,EACxB,MAAM,EAAE,WAAW,GAClB,OAAO,CAAC,cAAc,CAAC,CAAC;CAC5B;AAMD,wBAAgB,oBAAoB,IAAI,UAAU,CAajD"}

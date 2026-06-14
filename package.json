@@ -1,0 +1,48 @@
+{
+  "name": "@bonniebuilds/codes",
+  "version": "0.1.0",
+  "description": "AI coding agents that understand your project's architecture. Works with OpenCode, Paseo, and VS Code.",
+  "type": "module",
+  "bin": {
+    "bonnie": "dist/cli.js"
+  },
+  "main": "./dist/dto/index.js",
+  "types": "./dist/dto/index.d.ts",
+  "exports": {
+    ".": "./dist/dto/index.js",
+    "./dto": "./dist/dto/index.js"
+  },
+  "files": [
+    "dist",
+    "!dist/**/*.tsbuildinfo"
+  ],
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/joefatora/bonnie.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc",
+    "type-check": "tsc --noEmit",
+    "prepublishOnly": "tsc"
+  },
+  "dependencies": {
+    "@agentclientprotocol/sdk": "0.25.0",
+    "@ai-sdk/openai-compatible": "^2.0.49",
+    "@bonniebuilds/bonnie-codes-contracts": "^0.1.0",
+    "ai": "^6.0.202",
+    "zod": "^4.1.12"
+  },
+  "devDependencies": {
+    "@bonnie/tsconfig": "workspace:*",
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.8.2"
+  }
+}

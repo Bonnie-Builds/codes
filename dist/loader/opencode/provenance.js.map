@@ -1,0 +1,1 @@
+{"version":3,"file":"provenance.js","sourceRoot":"","sources":["../../../src/loader/opencode/provenance.ts"],"names":[],"mappings":"AASA,MAAM,UAAU,eAAe,CAAC,MAI/B;IACC,OAAO;QACL,UAAU,EAAE,MAAM,CAAC,UAAU;QAC7B,YAAY,EAAE,UAAU;QACxB,YAAY,EAAE,MAAM,CAAC,YAAY;QACjC,cAAc,EAAE,MAAM,CAAC,cAAc;QACrC,OAAO,EAAE,CAAC;KACX,CAAC;AACJ,CAAC"}

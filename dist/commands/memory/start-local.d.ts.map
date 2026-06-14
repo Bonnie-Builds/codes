@@ -1,0 +1,1 @@
+{"version":3,"file":"start-local.d.ts","sourceRoot":"","sources":["../../../src/commands/memory/start-local.ts"],"names":[],"mappings":";AA2CA,MAAM,WAAW,iBAAiB;IAChC,IAAI,CAAC,EAAE,MAAM,CAAC;IACd,YAAY,CAAC,EAAE,MAAM,CAAC;IACtB,WAAW,CAAC,EAAE,MAAM,CAAC;CACtB;AAKD,wBAAsB,gBAAgB,CACpC,OAAO,GAAE,iBAAsB,GAC9B,OAAO,CAAC,IAAI,CAAC,CAkGf"}

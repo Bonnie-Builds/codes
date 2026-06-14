@@ -1,0 +1,1 @@
+{"version":3,"file":"permission-gate-stub.d.ts","sourceRoot":"","sources":["../../src/session/permission-gate-stub.ts"],"names":[],"mappings":"AAOA,OAAO,KAAK,EAAE,iBAAiB,EAAE,kBAAkB,EAAE,MAAM,iBAAiB,CAAC;AAW7E,MAAM,WAAW,cAAc;IAQ7B,eAAe,CACb,OAAO,EAAE,iBAAiB,EAC1B,MAAM,EAAE,WAAW,GAClB,OAAO,CAAC,kBAAkB,CAAC,CAAC;CAChC;AAMD,wBAAgB,wBAAwB,IAAI,cAAc,CAoBzD"}

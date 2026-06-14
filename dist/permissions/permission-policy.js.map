@@ -1,0 +1,1 @@
+{"version":3,"file":"permission-policy.js","sourceRoot":"","sources":["../../src/permissions/permission-policy.ts"],"names":[],"mappings":"AA2CA,MAAM,UAAU,6BAA6B,CAC3C,mBAAmD,CAAC,WAAW,CAAC;IAEhE,MAAM,UAAU,GAAG,IAAI,GAAG,CAAsB,gBAAgB,CAAC,CAAC;IAElE,OAAO;QACL,YAAY,CAAC,eAAoC;YAC/C,OAAO,UAAU,CAAC,GAAG,CAAC,eAAe,CAAC,CAAC;QACzC,CAAC;KACF,CAAC;AACJ,CAAC"}

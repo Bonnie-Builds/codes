@@ -1,0 +1,1 @@
+{"version":3,"file":"permission-gate.d.ts","sourceRoot":"","sources":["../../src/permissions/permission-gate.ts"],"names":[],"mappings":"AAaA,OAAO,KAAK,EAAE,cAAc,EAAE,MAAM,oCAAoC,CAAC;AACzE,OAAO,KAAK,EAAE,gBAAgB,EAAE,MAAM,wBAAwB,CAAC;AAC/D,OAAO,KAAK,EAAE,OAAO,EAAE,MAAM,8BAA8B,CAAC;AAgE5D,wBAAgB,oBAAoB,CAClC,MAAM,EAAE,gBAAgB,EACxB,OAAO,EAAE,OAAO,GACf,cAAc,CA8DhB"}

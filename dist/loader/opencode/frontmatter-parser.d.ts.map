@@ -1,0 +1,1 @@
+{"version":3,"file":"frontmatter-parser.d.ts","sourceRoot":"","sources":["../../../src/loader/opencode/frontmatter-parser.ts"],"names":[],"mappings":"AA2BA,MAAM,WAAW,iBAAiB;IAEhC,WAAW,EAAE,MAAM,CAAC,MAAM,EAAE,MAAM,CAAC,CAAC;IAEpC,IAAI,EAAE,MAAM,CAAC;CACd;AAYD,wBAAgB,gBAAgB,CAAC,OAAO,EAAE,MAAM,GAAG,iBAAiB,GAAG,IAAI,CAqC1E"}
