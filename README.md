@@ -24,15 +24,16 @@ Bonnie Codes is a desktop app for running Claude Code and Codex agents on your p
 | Platform | |
 | --- | --- |
 | Mac (Apple silicon, macOS 13 or later) | [Download](https://bonniebuilds.com/download) |
-| Windows 10 and 11 (installer not signed yet) | [Download](https://bonniebuilds.com/download) |
+| Windows | Coming soon |
 | iPhone | [App Store](https://apps.apple.com/us/app/bonnie-codes/id6835009262) |
-| Linux | Use the command-line tool below |
+| Linux | Coming soon |
+| Android | Coming soon |
 
 The app runs your own Claude Code or Codex account. Pricing is on the [download page](https://bonniebuilds.com/download).
 
 ## Command-line tool and MCP server
 
-Linux, servers and codespaces have no desktop app, so the command-line tool covers them. It also serves Bonnie's tools to Claude Code, Codex and Cursor over MCP.
+The command-line tool runs on servers and codespaces, with no desktop app needed. It also serves Bonnie's tools to Claude Code, Codex and Cursor over MCP.
 
 ```sh
 npm install -g @bonniebuilds/codes   # Node 22.19 or later
