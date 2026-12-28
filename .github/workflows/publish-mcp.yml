@@ -17,7 +17,7 @@ jobs:
         run: |
           curl -fsSL "https://github.com/modelcontextprotocol/registry/releases/download/${VERSION}/mcp-publisher_linux_amd64.tar.gz" -o publisher.tar.gz
           curl -fsSL "https://github.com/modelcontextprotocol/registry/releases/download/${VERSION}/registry_${VERSION#v}_checksums.txt" -o checksums.txt
-          grep mcp-publisher_linux_amd64.tar.gz checksums.txt | sed 's#mcp-publisher_linux_amd64.tar.gz#publisher.tar.gz#' | sha256sum -c -
+          grep 'mcp-publisher_linux_amd64.tar.gz$' checksums.txt | sed 's#mcp-publisher_linux_amd64.tar.gz#publisher.tar.gz#' | sha256sum -c -
           tar xzf publisher.tar.gz mcp-publisher
       - run: ./mcp-publisher validate
       - run: ./mcp-publisher login github-oidc
